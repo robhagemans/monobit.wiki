@@ -1,0 +1,19 @@
+OS/2 supports various font formats. The native resource is the GPI font, sometimes stored in a file with suffix `.fnt` but more often in a dynamic link library file with the suffix `.fon`. Note that while this is the same suffix pattern as for Microsoft Windows, both the resource and the library format are very different.
+
+GPI font resources
+------------------
+
+The GPI font resource is based on the `FONTMETRICS` internal structure, documented in [The OS/2 Presentation Manager](https://ia903006.us.archive.org/cors_get.php?path=/29/items/os2presentationmanager/OS2%20Presentation%20Manager.pdf), (p.100 ff.)
+
+The source code of the [OS/2 GPI Font Tools](https://github.com/altsan/os2-gpi-font-tools) by Alexander Taylor is very well documented and has everything needed to decode the format.
+
+OS/2 `.fon` library files
+-------------------------
+
+- Like Windows `.fon` files, the OS/2 version is a library of resources contained in an executable file.
+- However, the OS/2 native executable format is the [`LX` Linear Executable](https://web.archive.org/web/20150810172739if_/http://hobbes.nmsu.edu/download/pub/os2/dev/info/lxexe.doc)
+- Older OS/2 files may be `NE` New Executables which is the same 16-bit executable format as Windows uses for `.fon` files. However, the resource table is structured differently and this format is very sparsely and poorly documented. A narrative description is given in [Resources and Decompiling Them](http://www.edm2.com/0206/resources.html) by Martin Lafaix.
+- There may be a difference between IBM and Microsoft OS/2 at play as the  [Microsoft OS/2 documentation](http://www.os2museum.com/files/docs/os210ptk/os2-1.0-ptk-prgref-1988.pdf) actually describes the same format as used by Windows. However, this is not what is used by OS/2 in practice.
+
+
+
