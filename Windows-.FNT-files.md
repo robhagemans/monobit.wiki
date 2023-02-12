@@ -1,7 +1,7 @@
 Windows .FNT resources
 ======================
 
-- Versions 2.0 and 3.0 bitmap `.fnt` resources are well documented by [Microsoft Knowledge Base 65123] (https://web.archive.org/web/20120215123301/http://support.microsoft.com/kb/65123) which is available in several places on the web, though no longer directly from Microsoft. 
+- Versions 2.0 and 3.0 bitmap `.fnt` resources are well documented by [Microsoft Knowledge Base 65123](https://web.archive.org/web/20120215123301/http://support.microsoft.com/kb/65123) which is available in several places on the web, though no longer directly from Microsoft. 
 
 - That document does not describe Version 1.0 which is documented in the [MS Windows SDK 1.03 Programmer's reference](http://www.os2museum.com/files/docs/win10sdk/windows-1.03-sdk-prgref-1986.pdf). See _Appendix C: Font Files_ (p. 432 ff.)
 
