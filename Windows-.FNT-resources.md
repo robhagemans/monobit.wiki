@@ -1,5 +1,5 @@
-Windows .FNT resources
-======================
+Bitmap font formats
+-------------------
 
 - Versions 2.0 and 3.0 bitmap `.fnt` resources are well documented by [Microsoft Knowledge Base 65123](https://web.archive.org/web/20120215123301/http://support.microsoft.com/kb/65123) which is available in several places on the web, though no longer directly from Microsoft. 
 
@@ -8,8 +8,8 @@ Windows .FNT resources
 - Neither source documents the format in which vector glyphs are stored, and I have not found any definitive sources on this. My reverse-engineered notes below.
 
 
-Windows vector font format
---------------------------
+Vector font format
+------------------
 
 - All vector `.fnt` files I have seen were Version 1.0 files, including those supplied with later versions of Windows. 
 
