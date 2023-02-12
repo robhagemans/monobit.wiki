@@ -3,7 +3,7 @@ OS/2 supports various font formats. The native resource is the GPI font, sometim
 GPI font resources
 ------------------
 
-The GPI font resource is based on the `FONTMETRICS` internal structure, documented in [The OS/2 Presentation Manager](https://ia903006.us.archive.org/cors_get.php?path=/29/items/os2presentationmanager/OS2%20Presentation%20Manager.pdf), (p.100 ff.)
+The GPI font resource is based on the `FONTMETRICS` internal structure, documented in [The OS/2 Presentation Manager](https://ia903006.us.archive.org/cors_get.php?path=/29/items/os2presentationmanager/OS2%20Presentation%20Manager.pdf) (p.100 ff.) and [Programming the OS/2 Warp](https://archive.org/details/programmingtheos2warpversion3gpi/page/n131/mode/2up?view=theater) (p.121 ff.).
 
 The source code of the [OS/2 GPI Font Tools](https://github.com/altsan/os2-gpi-font-tools) by Alexander Taylor is very well documented and has everything needed to decode the format.
 
