@@ -15,5 +15,13 @@ OS/2 `.fon` library files
 - Older OS/2 files may be `NE` New Executables which is the same 16-bit executable format as Windows uses for `.fon` files. However, the resource table is structured differently and this format is very sparsely and poorly documented. A narrative description is given in [Resources and Decompiling Them](http://www.edm2.com/0206/resources.html) by Martin Lafaix.
 - There may be a difference between IBM and Microsoft OS/2 at play as the  [Microsoft OS/2 documentation](http://www.os2museum.com/files/docs/os210ptk/os2-1.0-ptk-prgref-1988.pdf) actually describes the same format as used by Windows. However, this is not what is used by OS/2 in practice.
 
+Further reading
+---------------
+
+The `NE` header structure is given at [INT21](http://www.ctyme.com/intr/rb-2939.htm#table1596).
+OS/2 may also use the `LE` format, which is substantially similar and perhaps compatible with `LX`. It's also used by some DOS extenders and certain Windows device drivers. More information on `LX` and `LE` at:
+- https://github.com/radareorg/radare2/issues/314
+- http://fileformats.archiveteam.org/wiki/Linear_Executable
+- http://www.edm2.com/index.php/LX_-_Linear_eXecutable_Module_Format_Description
 
 
