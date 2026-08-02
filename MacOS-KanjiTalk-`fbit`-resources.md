@@ -65,7 +65,7 @@ Reverse-engineering notes
 
 `fbit` resources reside in resource forks, in the same way as `NFNT` and other resources. 
 
-A difference with the standard resource fork format is that the resource fork headers do not contain a name table in the same way. The names of the fonts appear to be stored in the 240-byte reserved area in the resource fork header. _(Exact offsets TBD)_
+~A difference with the standard resource fork format is that the resource fork headers do not contain a name table in the same way. The names of the fonts appear to be stored in the 240-byte reserved area in the resource fork header. There's a `uint8` string length at byte 0x30, followed by the file name as a string in mac-roman or mac-japanese encoding.~ This is likely done by software that handles the file, such as StuffIt archiver; it's not a dependable part of a resource fork. See https://retrocomputing.stackexchange.com/questions/30343/what-is-stored-in-the-0x0010-to-0x0100-offset-range-of-classic-mac-resource-fork/30351#30351
 
 ## `fdef` resources
 
