@@ -83,10 +83,10 @@ I have so far found three different storage models, where the difference is in h
 In this model, the encoding table follows the header immediately and is itself immediately followed by the glyph bitmaps.
 
 ### `fdef` ID 5
-The header is followed by a gap of 78 bytes (the first `uint16` is 128 or 256; otherwise zeroed), followed by the encoding table. The glyph definitions are stored in the data fork, raw without header.
+The header is followed by a gap of 78 bytes (the first `uint16` is 128 or 256; otherwise zeroed), followed by the encoding table. The glyph definitions are stored sequentially in the data fork, raw without header.
 
 ### `fdef` ID 7
-The header is followed by a gap of 64 bytes (`uint16`s 0, 8, 256, 0, 1024; otherwise zeroed), followed by the encoding table. The glyph definitions are stored in the data fork, raw without header.
+The header is followed by a gap of 16 bytes (`uint16`s 0, 8, 256, 0, 1024; otherwise zeroed) followed by a uint32 pointer into the data fork, followed by a gap of 44 zeroes bytes, followed by the encoding table. The glyph definitions are stored in the data fork at the position given by the pointer, as a byte offset from the start of the file. 
 
 ### Encoding table
 The encoding table starts with a `uint16` length field, denoting the number of records to follow. Each record is:
