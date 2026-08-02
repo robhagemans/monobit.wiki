@@ -86,7 +86,7 @@ In this model, the encoding table follows the header immediately and is itself i
 The header is followed by a gap of 78 bytes (the first `uint16` is 128 or 256; otherwise zeroed), followed by the encoding table. The glyph definitions are stored in the data fork, raw without header.
 
 ### `fdef` ID 7
-The header is followed by a gap of 66 bytes (`uint16`s 0, 8, 256, 0, 1024; otherwise zeroed), followed by the encoding table. The glyph definitions are stored in the data fork, raw without header.
+The header is followed by a gap of 64 bytes (`uint16`s 0, 8, 256, 0, 1024; otherwise zeroed), followed by the encoding table. The glyph definitions are stored in the data fork, raw without header.
 
 ### Encoding table
 The encoding table starts with a `uint16` length field, denoting the number of records to follow. Each record is:
